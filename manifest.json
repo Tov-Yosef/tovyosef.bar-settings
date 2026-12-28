@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tovyosef.bar-settings",
+  "name": "Control Center",
+  "version": "2.0.0",
+  "author": "tovyosef",
+  "description": "Noctalia-inspired 11-tab Control Center opened by right-clicking anywhere on the bar (no bar icon).",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "ControlCenter.qml"
+  }
+}
